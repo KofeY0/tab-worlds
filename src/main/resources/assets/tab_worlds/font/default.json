@@ -1,0 +1,25 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "tab_worlds:icons/overworld.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "tab_worlds:icons/nether.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "tab_worlds:icons/end.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\uE003"]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="tab_worlds"
+version="1.0"
+logoFile = "assets/tab_worlds/icon.png"
+authors = "KofeY0"
+displayName="Tab Worlds"
+description="Displays the player's dimension on the tab and adds the corresponding icon based on the dimension."
+
+[[dependencies.tab_worlds]]
+modId="neoforge"
+type="required"
+versionRange="[21,)"
+ordering="NONE"
+side="BOTH"
